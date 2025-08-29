@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Perpetualite Bug Hunt</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="nav">
+        <div class="brand">
+          <img src="logo.png" id="icon" alt="logo">
+          <span class="brand-name">The Perpetualite Bug Hunt</span>
+        </div>
+        <nav class="primary">
+          <a href="#" class="active">Home</a>
+          <a href="#submit">Submit Report</a>
+          <a href="#rules">Rules</a>
+          <a href="#reports">Reports</a>
+        </nav>
+        <div class="spacer"></div>
+        <div class="search">
+          <input type="text" placeholder="Search vulnerabilities...">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" 
+            fill="currentColor" viewBox="0 0 16 16">
+            <path d="M11.742 10.344a6.5 6.5 0 1 
+              0-1.397 1.398h-.001l3.85 3.85a1 
+              1 0 0 0 1.415-1.415l-3.85-3.85zM12 
+              6.5a5.5 5.5 0 1 1-11 0 
+              5.5 5.5 0 0 1 11 0z"/>
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="card hero-card">
+        <div class="media" style="background-image:url('cyber-bg.jpg');"></div>
+        <span class="kicker">Bug Bounty Program</span>
+        <h1 class="headline">Help Secure The Perpetualite</h1>
+        <p class="lead">Report vulnerabilities, exploits, or security issues you discover. 
+        Your contribution strengthens the safety of our digital ecosystem.</p>
+        <a href="#submit" class="btn" style="margin:15px;">Submit a Report</a>
+      </div>
+    </section>
+
+    <!-- Layout -->
+    <div class="layout">
+      <!-- Main Content -->
+      <main>
+        <!-- Bug Submission Form -->
+        <section id="submit" class="card" style="padding:20px;">
+          <h2>Submit a Vulnerability</h2>
+          <form id="reportForm">
+            <label>Full Name</label><br>
+            <input type="text" name="name" required><br>
+            
+            <label>Email</label><br>
+            <input type="email" name="email" required><br>
+            
+            <label>Vulnerability Title</label><br>
+            <input type="text" name="title" required><br>
+            
+            <label>Description</label><br>
+            <textarea name="description" required></textarea><br>
+            
+            <label>Steps to Reproduce</label><br>
+            <textarea name="steps" required></textarea><br>
+            
+            <button type="submit" class="btn">Submit Report</button>
+          </form>
+          <p id="formMessage" style="margin-top:10px;"></p>
+        </section>
+
+        <!-- Recent Reports -->
+        <section id="reports" class="card" style="padding:20px; margin-top:20px;">
+          <h2>Recent Reports</h2>
+          <section class="grid">
+            <div class="article-card">
+              <div class="thumb" style="background-image:url('xss.png');"></div>
+              <div class="content">
+                <h4>XSS Vulnerability in Login Form</h4>
+                <div class="meta">Reported by John D. · Aug 2025</div>
+              </div>
+            </div>
+            <div class="article-card">
+              <div class="thumb" style="background-image:url('sql.png');"></div>
+              <div class="content">
+                <h4>SQL Injection in Search Field</h4>
+                <div class="meta">Reported by Maria S. · Aug 2025</div>
+              </div>
+            </div>
+            <div class="article-card">
+              <div class="thumb" style="background-image:url('csrf.png');"></div>
+              <div class="content">
+                <h4>CSRF in Password Reset</h4>
+                <div class="meta">Reported by Kevin L. · Aug 2025</div>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+
+      <!-- Sidebar -->
+      <aside>
+        <div id="rules" class="widget">
+          <h3>Rules & Scope</h3>
+          <p>✔ Only report actual security vulnerabilities<br>
+             ✔ No DDoS or spam attacks<br>
+             ✔ Respect user privacy & data<br>
+             ✔ Provide clear steps to reproduce</p>
+        </div>
+        <div class="widget">
+          <h3>Tags</h3>
+          <div class="tags">
+            <span class="tag">XSS</span>
+            <span class="tag">SQL Injection</span>
+            <span class="tag">CSRF</span>
+            <span class="tag">Authentication</span>
+            <span class="tag">Privilege Escalation</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      &copy; 2025 The Perpetualite Bug Hunt · Strengthening Security Together
+    </footer>
+  </div>
+</body>
+</html>
